@@ -1,0 +1,99 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1471 >>
+stream
+BT
+/F1 18 Tf
+54 745 Td
+(ARYAN RAJ) Tj
+/F1 11 Tf
+0 -20 Td
+(Frontend Developer | B.Tech CSE Student at RCCIIT) Tj
+0 -16 Td
+(Email: cse2026b04@rcciit.org.in) Tj
+0 -14 Td
+(GitHub: https://github.com/aryanraj26-3-2007/Habitly) Tj
+0 -14 Td
+(LinkedIn: https://www.linkedin.com/in/aryan-raj-394aa5315) Tj
+0 -15 Td
+() Tj
+/F2 12 Tf
+0 -18 Td
+(EDUCATION) Tj
+/F1 10.5 Tf
+0 -15 Td
+(B.Tech in Computer Science Engineering - RCCIIT \(2024 - 2028\)) Tj
+0 -15 Td
+() Tj
+/F2 12 Tf
+0 -18 Td
+(TECHNICAL SKILLS) Tj
+/F1 10.5 Tf
+0 -15 Td
+(Frontend: HTML5, CSS3, JavaScript \(ES6+\), React, Responsive Design) Tj
+0 -15 Td
+(Languages: C, Java, Python) Tj
+0 -15 Td
+(Tools: Git, GitHub, VS Code, Chrome DevTools) Tj
+0 -15 Td
+() Tj
+/F2 12 Tf
+0 -18 Td
+(FEATURED PROJECTS) Tj
+/F1 10.5 Tf
+0 -15 Td
+(1. Habitly - Daily Habit & Streak Tracking Web Application) Tj
+0 -15 Td
+(   Built responsive interface with HTML5, CSS3, and JavaScript.) Tj
+0 -15 Td
+(   Repository: https://github.com/aryanraj26-3-2007/Habitly) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(2. AlgoViz Studio - Interactive Algorithm Visualizer) Tj
+0 -15 Td
+(   Sorting & pathfinding visualizer using HTML5 Canvas & Vanilla JS.) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(3. CampusSync RCCIIT - Academic Timetable & Resource Portal) Tj
+0 -15 Td
+(   Responsive student dashboard built with React and CSS3.) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(4. LexiMark - Split-Pane Markdown Editor & Live Preview) Tj
+0 -15 Td
+(   Client-side Markdown parser and export tool in Vanilla JS.) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000001774 00000 n 
+0000001844 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+1919
+%%EOF
