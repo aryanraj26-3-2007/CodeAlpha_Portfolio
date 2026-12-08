@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LinkedIn Demo Video Studio — Aryan Raj Portfolio</title>
+    <meta
+      name="description"
+      content="Free browser-based LinkedIn walkthrough video generator explaining the screen features of Aryan Raj's developer portfolio."
+    />
+    <meta name="theme-color" content="#070B14" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#studio-main">Skip to video studio</a>
+
+    <!-- Clean 3-Zone Top Bar -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="./index.html" class="brand-wordmark">Aryan Raj</a>
+
+        <nav class="primary-nav" aria-label="Studio Navigation">
+          <a href="./index.html#hero" class="nav-link">Portfolio</a>
+          <a href="./index.html#skills" class="nav-link">Skills</a>
+          <a href="./index.html#projects" class="nav-link">Projects</a>
+          <a href="./index.html#resume" class="nav-link">Resume</a>
+        </nav>
+
+        <div class="header-actions">
+          <a href="./index.html" class="btn btn-secondary btn-sm">Back to Portfolio</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="studio-main" class="studio-main">
+      <div class="container">
+        <div class="studio-header">
+          <p class="section-index">01. LinkedIn Demo Video Studio</p>
+          <h1 class="studio-title">Export a walkthrough video of this project’s screen.</h1>
+          <p class="studio-subtitle">
+            Runs 100% locally in your browser with zero paid APIs. Preview the 6 screen
+            sections, pick your LinkedIn format, and export a downloadable video file.
+          </p>
+        </div>
+
+        <div class="studio-workspace">
+          <!-- Left: Live Canvas Video Preview & Export Controls -->
+          <section class="studio-player-panel" aria-label="Video Preview Player">
+            <div class="studio-toolbar">
+              <div class="filter-bar" role="group" aria-label="Video aspect ratio">
+                <button
+                  type="button"
+                  class="filter-btn is-active"
+                  data-aspect="16:9"
+                  aria-pressed="true"
+                >
+                  16:9 Landscape
+                </button>
+                <button
+                  type="button"
+                  class="filter-btn"
+                  data-aspect="1:1"
+                  aria-pressed="false"
+                >
+                  1:1 Square
+                </button>
+              </div>
+
+              <span class="studio-timer tabular-nums" id="studio-timer">00:00 / 00:32</span>
+            </div>
+
+            <div class="studio-canvas-frame" id="canvas-frame">
+              <canvas
+                id="demo-canvas"
+                width="1280"
+                height="720"
+                aria-label="Animated portfolio walkthrough video preview"
+              ></canvas>
+            </div>
+
+            <!-- Scrubber & Playback Controls -->
+            <div class="studio-controls">
+              <div class="studio-btn-group">
+                <button type="button" class="btn btn-secondary btn-sm" id="btn-play-pause">
+                  Pause
+                </button>
+                <button type="button" class="btn btn-secondary btn-sm" id="btn-restart">
+                  Restart
+                </button>
+              </div>
+
+              <button type="button" class="btn btn-primary btn-sm" id="btn-export-video">
+                Record &amp; Download Video (.webm)
+              </button>
+            </div>
+
+            <p class="studio-export-status" id="export-status" role="status" aria-live="polite"></p>
+
+            <!-- Scene Selector Buttons -->
+            <div class="scene-strip" role="group" aria-label="Jump to screen feature scene">
+              <button type="button" class="scene-btn is-active" data-scene="0">
+                01. Hero Split
+              </button>
+              <button type="button" class="scene-btn" data-scene="1">
+                02. About Ledger
+              </button>
+              <button type="button" class="scene-btn" data-scene="2">
+                03. Skill Bars
+              </button>
+              <button type="button" class="scene-btn" data-scene="3">
+                04. Project Cards
+              </button>
+              <button type="button" class="scene-btn" data-scene="4">
+                05. Resume PDF
+              </button>
+              <button type="button" class="scene-btn" data-scene="5">
+                06. Contact Flow
+              </button>
+            </div>
+          </section>
+
+          <!-- Right: Synced Screen Script & LinkedIn Post Copy -->
+          <aside class="studio-sidebar" aria-label="Script and LinkedIn Caption">
+            <div class="studio-card">
+              <h2 class="studio-card-title">Screen Feature Narration</h2>
+              <p class="studio-card-desc">
+                Synced to the active scene on screen. Read this if you want to record a quick
+                voiceover in CapCut, Clipchamp, or OBS.
+              </p>
+
+              <div class="script-list" id="script-list">
+                <div class="script-item is-active" data-script-scene="0">
+                  <span class="script-time tabular-nums">00:00 – 00:05 · Hero Split</span>
+                  <p>
+                    “I built my developer portfolio from scratch with HTML5, CSS3, and Vanilla
+                    JavaScript—opening with a responsive split hero, portrait frame, and 4-column
+                    academic summary strip.”
+                  </p>
+                </div>
+                <div class="script-item" data-script-scene="1">
+                  <span class="script-time tabular-nums">00:05 – 00:10 · About Ledger</span>
+                  <p>
+                    “The About section pairs my B.Tech CSE narrative at RCCIIT with a structured
+                    3-row ledger detailing education, frontend focus, and core CS foundations.”
+                  </p>
+                </div>
+                <div class="script-item" data-script-scene="2">
+                  <span class="script-time tabular-nums">00:10 – 00:16 · Interactive Skills</span>
+                  <p>
+                    “Skills across HTML5, CSS3, JavaScript, React, C, Java, and Python can be
+                    filtered live, with proficiency bars animated via IntersectionObserver.”
+                  </p>
+                </div>
+                <div class="script-item" data-script-scene="3">
+                  <span class="script-time tabular-nums">00:16 – 00:22 · Projects &amp; Modal</span>
+                  <p>
+                    “Each project card—including Habitly—supports category filtering, GitHub
+                    links, and an accessible Case Overview modal with keyboard Escape support.”
+                  </p>
+                </div>
+                <div class="script-item" data-script-scene="4">
+                  <span class="script-time tabular-nums">00:22 – 00:27 · Resume PDF</span>
+                  <p>
+                    “Recruiters can download a formatted PDF resume directly or inspect a
+                    print-ready curriculum vitae preview inside the browser.”
+                  </p>
+                </div>
+                <div class="script-item" data-script-scene="5">
+                  <span class="script-time tabular-nums">00:27 – 00:32 · Contact &amp; Deploy</span>
+                  <p>
+                    “The Contact section includes one-click email copying, client-side validation,
+                    and zero-build deployment ready for GitHub Pages.”
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="studio-card">
+              <div class="studio-card-head">
+                <h2 class="studio-card-title">LinkedIn Post Caption</h2>
+                <button type="button" class="btn btn-secondary btn-sm" id="btn-copy-caption">
+                  Copy Caption
+                </button>
+              </div>
+              <textarea
+                id="linkedin-caption"
+                class="caption-textarea"
+                rows="6"
+                readonly
+              >Built my personal developer portfolio from scratch using semantic HTML5, modern CSS3, and Vanilla JavaScript (zero frameworks).
+
+Features shown on screen:
+- Responsive dark-navy split hero &amp; B.Tech CSE (RCCIIT) summary strip
+- Live category filters &amp; IntersectionObserver skill bars (HTML, CSS, JS, React, C, Java, Python)
+- Interactive project cards (including Habitly) with accessible Case Overview modals
+- Browser Resume preview + direct PDF download
+- Clipboard email copy &amp; validated contact form
+
+Deployed via GitHub Pages. Feedback is welcome!
+
+#WebDevelopment #FrontendDeveloper #HTML5 #CSS3 #JavaScript #Portfolio #RCCIIT</textarea>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </main>
+
+    <script type="module" src="./studio.js"></script>
+  </body>
+</html>
